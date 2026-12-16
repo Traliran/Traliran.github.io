@@ -20,14 +20,6 @@
         "desc_en": "Terminal UI AI client featuring model benchmarking, workspace RAG, and Vim keybindings.",
         "url": "https://github.com/Traliran/traliran-ai-hub-cli",
         "screenshots": ["assets/img/cli-1.png"]
-      },
-      {
-        "name": "traliran-ai-hub-driftwm",
-        "type": "WM Integrated Edition",
-        "desc_ru": "Специализированный дистрибутив интерфейса, адаптированный под эстетику плитчатых окнонников.",
-        "desc_en": "Specialized edition tuned for tiling window managers and minimalist workflows.",
-        "url": "https://github.com/Traliran/traliran-ai-hub-driftwm",
-        "screenshots": ["assets/img/drift-1.png"]
       }
     ]
   }
