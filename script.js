@@ -1,7 +1,6 @@
 let currentLang = 'en'; // default language — English
 
 document.addEventListener('DOMContentLoaded', () => {
-    initTheme();
     loadNews();
     setupEventListeners();
 });
@@ -110,31 +109,10 @@ async function loadNews() {
     }
 }
 
-// Theme: dark by default, light on toggle
-function initTheme() {
-    const saved = localStorage.getItem('theme');
-    const theme = saved || 'dark';
-    document.documentElement.setAttribute('data-theme', theme);
-    updateThemeIcon(theme);
-}
-
-function toggleTheme() {
-    const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', cur);
-    localStorage.setItem('theme', cur);
-    updateThemeIcon(cur);
-}
-
-function updateThemeIcon(theme) {
-    const btn = document.getElementById('theme-toggle');
-    if (btn) btn.innerText = theme === 'light' ? '☀️' : '🌙';
-}
-
 function setupEventListeners() {
     document.getElementById('lang-toggle').addEventListener('click', () => {
         applyLang(currentLang === 'en' ? 'ru' : 'en');
     });
-    document.getElementById('theme-toggle').addEventListener('click', toggleTheme);
     setupProjectModal();
     applyLang('en');
 }

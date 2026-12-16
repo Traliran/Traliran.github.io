@@ -395,17 +395,6 @@
         if (state.openedId) closePost();
     }
 
-    // theme (shared with index via localStorage)
-    function initTheme() {
-        var theme = localStorage.getItem('theme') || 'dark';
-        document.documentElement.setAttribute('data-theme', theme);
-        updateThemeIcon(theme);
-    }
-    function updateThemeIcon(theme) {
-        var btn = $('theme-toggle');
-        if (btn) btn.textContent = theme === 'light' ? '☀️' : '🌙';
-    }
-
     function applyLang(lang) {
         state.currentLang = lang;
         document.documentElement.lang = lang;
@@ -421,13 +410,6 @@
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-        initTheme();
-        $('theme-toggle').addEventListener('click', function () {
-            var cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-            document.documentElement.setAttribute('data-theme', cur);
-            localStorage.setItem('theme', cur);
-            updateThemeIcon(cur);
-        });
         $('lang-toggle').addEventListener('click', function () {
             applyLang(state.currentLang === 'en' ? 'ru' : 'en');
         });

@@ -1,4 +1,4 @@
-/* B2B page: theme toggle + full EN/RU language switch. Content uses data-i18n keys, like index and blog pages. */
+/* B2B page: full EN/RU language switch. Content uses data-i18n keys, like index and blog pages. */
 (function () {
     'use strict';
 
@@ -93,17 +93,6 @@
 
     var lang = 'en';
 
-    function updateThemeIcon(theme) {
-        var btn = document.getElementById('theme-toggle');
-        if (btn) btn.textContent = theme === 'light' ? '☀️' : '🌙';
-    }
-
-    function initTheme() {
-        var theme = localStorage.getItem('theme') || 'dark';
-        document.documentElement.setAttribute('data-theme', theme);
-        updateThemeIcon(theme);
-    }
-
     function applyLang(next) {
         lang = next;
         document.documentElement.lang = next;
@@ -120,13 +109,6 @@
     }
 
     document.addEventListener('DOMContentLoaded', function () {
-        initTheme();
-        document.getElementById('theme-toggle').addEventListener('click', function () {
-            var cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-            document.documentElement.setAttribute('data-theme', cur);
-            localStorage.setItem('theme', cur);
-            updateThemeIcon(cur);
-        });
         document.getElementById('lang-toggle').addEventListener('click', function () {
             applyLang(lang === 'en' ? 'ru' : 'en');
         });
