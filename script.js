@@ -34,7 +34,7 @@ const i18n = {
         btn_read_onsite: 'Читать на сайте →',
         devto_desc: 'Публикую разборы системного программирования, Fedora / Linux, написания клиентов C/GTK и тонкостей оптимизации.',
         footer_slogan: 'Crafting lightweight Linux ecosystem & privacy-first AI software.',
-        support_title: 'Поддержать разработку ☕',
+        support_title: 'Поддержать разработку',
         support_sub: 'Если мои open-source проекты приносят вам пользу:'
     },
     en: {
@@ -65,7 +65,7 @@ const i18n = {
         btn_read_onsite: 'Read on-site →',
         devto_desc: 'I write about systems programming, Fedora / Linux, C/GTK clients and optimization details.',
         footer_slogan: 'Crafting lightweight Linux ecosystem & privacy-first AI software.',
-        support_title: 'Support development ☕',
+        support_title: 'Support development',
         support_sub: 'If my open-source projects are useful to you:'
     }
 };

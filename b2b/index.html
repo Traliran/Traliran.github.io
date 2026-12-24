@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://traliran.github.io/assets/img/ai-hub-1.png">
     <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body class="landing-page">
 
     <header class="navbar">
         <div class="container nav-container">
@@ -24,12 +24,14 @@
                 <a href="../#ecosystem" data-i18n="nav_ecosystem">Ecosystem</a>
                 <a href="../#about" data-i18n="nav_about">About</a>
                 <a href="../#news" data-i18n="nav_news">News</a>
+                <span class="nav-divider" aria-hidden="true"></span>
                 <a href="../blog/" data-i18n="nav_blog">Blog</a>
                 <a href="./" class="nav-active" data-i18n="nav_b2b">B2B</a>
-                <a href="https://dev.to/traliran" target="_blank" class="ext-link">Dev.to ↗</a>
+                <a href="../t-ai-h/" data-i18n="nav_taih">AI Hub</a>
+                <a href="https://dev.to/traliran" target="_blank" rel="noopener" class="ext-link">Dev.to ↗</a>
             </nav>
             <div class="nav-controls">
-                <button id="lang-toggle" class="btn-pill">EN</button>
+                <button id="lang-toggle" class="btn-pill" aria-label="Switch language">EN</button>
             </div>
         </div>
     </header>
@@ -38,7 +40,7 @@
         <!-- Hero -->
         <section class="hero b2b-hero fade-in">
             <div class="container">
-                <div class="hero-badge" data-i18n="b2b_badge">🛠️ Custom Builds & B2B</div>
+                <div class="hero-badge" data-i18n="b2b_badge">Custom Builds & B2B</div>
                 <h1 class="hero-title" data-i18n="b2b_title">Custom Builds, B2B Deployments & Integrations</h1>
                 <p class="hero-subtitle"><strong>Traliran AI Hub</strong> <span data-i18n="b2b_subtitle">is 100% free and open-source under the AGPLv3 license. If you are a team, agency, or Web3 project that needs a ready-to-use, zero-server AI workspace tailored to your internal workflows without spending weeks on configuration — I provide custom turn-key deployments.</span></p>
                 <div class="hero-actions">
@@ -57,7 +59,7 @@
                 <div class="projects-grid">
                     <!-- Tier 1 -->
                     <div class="card">
-                        <div class="card-header"><span class="badge badge-accent">Tier 1</span></div>
+                        <div class="card-header"><span class="badge">Tier 1</span></div>
                         <h3 data-i18n="b2b_t1_title">Branded Workspace</h3>
                         <div class="price-tag">$150 – $300</div>
                         <ul class="check-list">
@@ -68,7 +70,7 @@
 
                     <!-- Tier 2 -->
                     <div class="card">
-                        <div class="card-header"><span class="badge badge-accent">Tier 2</span></div>
+                        <div class="card-header"><span class="badge">Tier 2</span></div>
                         <h3 data-i18n="b2b_t2_title">Self-Hosted Hub + Python/SQLite Sync</h3>
                         <div class="price-tag">$300 – $700</div>
                         <ul class="check-list">
@@ -79,7 +81,7 @@
 
                     <!-- Tier 3 -->
                     <div class="card">
-                        <div class="card-header"><span class="badge badge-accent">Tier 3</span></div>
+                        <div class="card-header"><span class="badge">Tier 3</span></div>
                         <h3 data-i18n="b2b_t3_title">Custom Feature Development</h3>
                         <div class="price-tag">$300+</div>
                         <ul class="check-list">
@@ -97,12 +99,12 @@
                 <h2 class="section-title" data-i18n="b2b_privacy_title">Privacy & Infrastructure</h2>
                 <div class="philosophy-grid">
                     <div class="ph-card">
-                        <div class="ph-icon">🔒</div>
+                        <div class="ph-icon">01</div>
                         <h4 data-i18n="b2b_p1_title">100% Client-Side / Zero-Server Footprint</h4>
                         <p data-i18n="b2b_p1_text">API keys and sensitive prompts stay in your team's local browser storage (IndexedDB) or local SQLite DB.</p>
                     </div>
                     <div class="ph-card">
-                        <div class="ph-icon">💰</div>
+                        <div class="ph-icon">02</div>
                         <h4 data-i18n="b2b_p2_title">Zero Monthly SaaS Fees</h4>
                         <p data-i18n="b2b_p2_text">Pay once for implementation, use forever with your own API keys (OpenAI, Anthropic, OpenRouter, Ollama, etc.).</p>
                     </div>

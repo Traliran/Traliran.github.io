@@ -5,7 +5,7 @@
     var labels = {
         en: {
             nav_ecosystem: 'Ecosystem', nav_about: 'About', nav_news: 'News', nav_blog: 'Blog', nav_b2b: 'B2B',
-            b2b_badge: '🛠️ Custom Builds & B2B',
+            b2b_badge: 'Custom Builds & B2B',
             b2b_title: 'Custom Builds, B2B Deployments & Integrations',
             b2b_subtitle: 'is 100% free and open-source under the AGPLv3 license. If you are a team, agency, or Web3 project that needs a ready-to-use, zero-server AI workspace tailored to your internal workflows without spending weeks on configuration — I provide custom turn-key deployments.',
             b2b_order: 'Order Custom Build ↗',
@@ -48,7 +48,7 @@
         },
         ru: {
             nav_ecosystem: 'Экосистема', nav_about: 'Обо мне', nav_news: 'Новости', nav_blog: 'Блог', nav_b2b: 'B2B',
-            b2b_badge: '🛠️ Кастомные сборки и B2B',
+            b2b_badge: 'Кастомные сборки и B2B',
             b2b_title: 'Кастомные сборки, B2B-внедрения и интеграции',
             b2b_subtitle: '— это 100% бесплатный проект с открытым кодом под лицензией AGPLv3. Если вы команда, агентство или Web3-проект и вам нужно готовое AI-рабочее место без серверов под ваши внутренние процессы, без недель настройки — я делаю внедрения под ключ.',
             b2b_order: 'Заказать сборку ↗',
