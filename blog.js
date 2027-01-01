@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2026 Traliran
+
 /* Blog page: RSS feed reader — full articles on-site, no redirect to dev.to.
  * Source: https://dev.to/feed/traliran (RSS <description> already holds full HTML).
  * Strategy: direct fetch -> CORS proxies -> dev.to REST API fallback. Cache in localStorage.

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2026 Traliran
+
 /* B2B page: full EN/RU language switch. Content uses data-i18n keys, like index and blog pages. */
 (function () {
     'use strict';

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2026 Traliran
+
 /* AI Hub landing: fixed dark theme, EN/RU language switch. Content uses data-i18n keys. */
 (function () {
     'use strict';
