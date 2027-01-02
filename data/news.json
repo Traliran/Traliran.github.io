@@ -1,5 +1,23 @@
 [
     {
+    "id": 6,
+    "date": "2027-01-02",
+    "title_en": "Traliran AI Hub CLI is now archived.",
+    "title_ru": "Traliran AI Hub CLI теперь в архиве.",
+    "summary_en": "I stopped maintaining it, updating it, and fixing bugs. The repository remains available for reference.",
+    "summary_ru": "Я прекратил его поддержку, обновление и исправление ошибок. Репозиторий остается доступным для ознакомления.",
+    "link": "https://github.com/Traliran/traliran-ai-hub-cli"
+    },
+    {
+    "id": 5,
+    "date": "2027-01-01",
+    "title_en": "CTinyASR released — single-binary C11 dictation for Wayland and X11",
+    "title_ru": "Вышел CTinyASR — однобинарная диктовка на C11 для Wayland и X11",
+    "summary_en": "A local dictation utility that records speech, transcribes it with the embedded TinyASR engine (en/ru/uk), and injects text into the active window without Python, browser stacks, or cloud services.",
+    "summary_ru": "Локальная утилита диктовки: записывает речь, распознаёт её встроенным движком TinyASR (en/ru/uk) и вставляет текст в активное окно без Python, браузерных стеков и облачных сервисов.",
+    "link": "https://github.com/Traliran/CTinyASR"
+    },
+    {
     "id": 1,
     "date": "2026-12-26",
     "title_en": "I wrote a book titled «Architecture Under Control», which covers how to manage AI agents and architecture.",
