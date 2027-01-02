@@ -31,6 +31,8 @@ const i18n = {
         durank_desc: 'Ультрабыстрый анализатор занятого места на диске. Написан на C11 в одном файле, мгновенно визуализирует структуры папок прямо в терминале.',
         notess_desc: 'Минималистичный десктопный клиент для мгновенной отправки заметок в Memos API v1. Без тяжелых JSON-библиотек и фреймворков.',
         cwtnote_desc: 'Локальные Markdown-заметки для Linux desktop на C/GTK4 и libadwaita: авто-коммиты в Git при сохранении, вики-ссылки, предпросмотр и быстрый ввод.',
+        auc_desc: 'Практическое руководство по управлению AI-командой разработки: архитектура, спецификации, контракты и приёмка результата по явным критериям. 18 глав, три языка, Markdown и PDF.',
+        ctinyasr_desc: 'Однобинарная диктовка на C11: записывает речь, распознаёт через встроенный TinyASR (en/ru/uk) и вставляет текст в активное окно Wayland или X11.',
         title_about: 'Обо мне и Инженерной философии',
         about_lead: 'Привет! Я Traliran — разработчик программного обеспечения, сфокусированный на создании легковесных системных утилит, приватных инструментов для работы с ИИ.',
         about_body: 'Мой подход основан на снижении системных накладных расходов: я предпочитаю чистый C11, ванильный JavaScript и POSIX-совместимые стандарты громоздким фреймворкам. Всё ПО разрабатывается по принципам Unix — каждая утилита делает одну вещь и делает её максимально быстро.',
@@ -65,6 +67,8 @@ const i18n = {
         durank_desc: 'Ultra-fast disk usage analyzer. Single-file C11, instantly visualizes folder structures in the terminal.',
         notess_desc: 'Minimalist desktop client for instant note capture to Memos API v1. No heavy JSON libs or frameworks.',
         cwtnote_desc: 'Local-first Markdown notes for Linux desktop in C/GTK4 & libadwaita with automatic Git history, wikilinks, live preview, and fast capture.',
+        auc_desc: 'A practical guide to managing an AI development team: architecture, specifications, contracts, and acceptance by explicit criteria. 18 chapters, three languages, Markdown and PDF.',
+        ctinyasr_desc: 'Single-binary C11 dictation: records speech, transcribes with embedded TinyASR (en/ru/uk), and injects text into the active Wayland or X11 window.',
         title_about: 'About & Engineering Philosophy',
         about_lead: 'Hi! I’m Traliran — a software developer focused on lightweight system utilities, privacy-first AI tools.',
         about_body: 'My approach is about cutting overhead: pure C11, vanilla JavaScript and POSIX standards instead of bloated frameworks. All software follows the Unix way — do one thing and do it fast.',
@@ -134,6 +138,7 @@ function setupProjectModal() {
     const modalTitle = document.getElementById('project-modal-title');
     const modalImg = document.getElementById('project-modal-image');
     const modalDesc = document.getElementById('project-modal-desc');
+    const modalImgWrap = modal.querySelector('.project-modal-image-wrap');
     const modalTags = document.getElementById('project-modal-tags');
     const modalLinks = document.getElementById('project-modal-links');
     const closeBtn = document.getElementById('project-modal-close');
@@ -151,10 +156,12 @@ function setupProjectModal() {
         modalDesc.innerText = desc ? desc.innerText : '';
 
         if (img) {
+            modalImgWrap.style.display = '';
             modalImg.onerror = null;
             modalImg.src = img.currentSrc || img.src;
             modalImg.alt = img.alt || modalTitle.innerText;
         } else {
+            modalImgWrap.style.display = 'none';
             modalImg.removeAttribute('src');
             modalImg.alt = modalTitle.innerText;
         }
